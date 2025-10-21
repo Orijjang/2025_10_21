@@ -1,0 +1,14 @@
+package kr.co.sboard.dto;
+
+import lombok.Data;
+import org.springframework.stereotype.Component;
+import org.springframework.web.context.annotation.SessionScope;
+
+@Data
+@Component
+@SessionScope
+public class SessionDTO {
+
+    private String code;
+
+}
